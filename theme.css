@@ -41,3 +41,14 @@ main :is(.intro-split, .content-depth, .faq, .legal-section, .card-copy, .resour
 .mobile-verification { margin-top: 22px; }
 .mobile-verification summary { min-height: 44px; }
 .mobile-verification p { margin: 16px 0 0; }
+
+/* 游戏外链默认折叠，保留原生键盘和触摸交互。 */
+.site-footer .footer-games{min-width:0}
+.site-footer .footer-games>summary{display:flex;align-items:center;gap:8px;min-height:44px;cursor:pointer;list-style:none;color:inherit;font:inherit}
+.site-footer .footer-games>summary::-webkit-details-marker{display:none}
+.site-footer .footer-games>summary:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px}
+.site-footer .footer-games-arrow{display:inline-block;transition:transform .15s ease}
+.site-footer .footer-games[open]>summary .footer-games-arrow{transform:rotate(180deg)}
+.site-footer .footer-games-links{min-width:0;padding:4px 0 0 12px;border-left:1px solid var(--line)}
+.site-footer .footer-games-links a{display:flex;align-items:center;min-height:44px;overflow-wrap:anywhere}
+@media(prefers-reduced-motion:reduce){.site-footer .footer-games-arrow{transition:none}}
