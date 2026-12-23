@@ -226,4 +226,68 @@
 <changefreq>monthly</changefreq>
 <priority>0.3</priority>
 </url>
+<url>
+<loc>https://odioelchocolate.games/play/original-50f/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://odioelchocolate.games/play/original-50f/" />
+<xhtml:link rel="alternate" hreflang="es" href="https://odioelchocolate.games/es/play/original-50f/" />
+<lastmod>2026-12-23</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://odioelchocolate.games/es/play/original-50f/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://odioelchocolate.games/play/original-50f/" />
+<xhtml:link rel="alternate" hreflang="es" href="https://odioelchocolate.games/es/play/original-50f/" />
+<lastmod>2026-12-23</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://odioelchocolate.games/play/tower-rescue/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://odioelchocolate.games/play/tower-rescue/" />
+<xhtml:link rel="alternate" hreflang="es" href="https://odioelchocolate.games/es/play/tower-rescue/" />
+<lastmod>2026-12-23</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://odioelchocolate.games/es/play/tower-rescue/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://odioelchocolate.games/play/tower-rescue/" />
+<xhtml:link rel="alternate" hreflang="es" href="https://odioelchocolate.games/es/play/tower-rescue/" />
+<lastmod>2026-12-23</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://odioelchocolate.games/play/saigon-nights/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://odioelchocolate.games/play/saigon-nights/" />
+<xhtml:link rel="alternate" hreflang="es" href="https://odioelchocolate.games/es/play/saigon-nights/" />
+<lastmod>2026-12-23</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://odioelchocolate.games/es/play/saigon-nights/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://odioelchocolate.games/play/saigon-nights/" />
+<xhtml:link rel="alternate" hreflang="es" href="https://odioelchocolate.games/es/play/saigon-nights/" />
+<lastmod>2026-12-23</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://odioelchocolate.games/es/the-last-elevator/</loc>
+<xhtml:link rel="alternate" hreflang="es" href="https://odioelchocolate.games/es/the-last-elevator/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://odioelchocolate.games/the-last-elevator/" />
+<lastmod>2026-12-23</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://odioelchocolate.games/the-last-elevator/</loc>
+<xhtml:link rel="alternate" hreflang="es" href="https://odioelchocolate.games/es/the-last-elevator/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://odioelchocolate.games/the-last-elevator/" />
+<lastmod>2026-12-23</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
 </urlset>
